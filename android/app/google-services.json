@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "296309887782",
+    "project_id": "kohiya-d8277",
+    "storage_bucket": "kohiya-d8277.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:296309887782:android:c0e182ff4c8d57b4d127e7",
+        "android_client_info": {
+          "package_name": "com.example.kohiya"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDJlKkVINszcp44iik2Hnw84W2sTl8Crkg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
